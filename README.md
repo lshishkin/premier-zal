@@ -75,8 +75,6 @@ npm install
 ### Режим разработки
 ```bash
 npm run start
-# или
-npm run dev
 ```
 
 Откроется в браузере по адресу `http://localhost:3000`
